@@ -14,6 +14,7 @@ const links: { label: string; path: string }[] = [
   { label: 'Home', path: '/' },
   { label: 'Account', path: '/account' },
   { label: 'Counter Program', path: '/counter' },
+  { label: 'ETF Token Program', path: '/etftoken' },
 ]
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

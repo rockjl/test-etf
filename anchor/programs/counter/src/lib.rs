@@ -2,7 +2,7 @@
 
 use anchor_lang::prelude::*;
 
-declare_id!("Count3AcZucFDPSFBAeHkQ6AvttieKUkyJ8HiQGhQwe");
+declare_id!("CDHMZTEghgmKrGZVBagRCuYdCA9hH94LosYEoQ9dx4RG");
 
 #[program]
 pub mod counter {
@@ -38,9 +38,9 @@ pub struct InitializeCounter<'info> {
     pub payer: Signer<'info>,
 
     #[account(
-  init,
-  space = 8 + Counter::INIT_SPACE,
-  payer = payer
+        init,
+        space = 8 + Counter::INIT_SPACE,
+        payer = payer
     )]
     pub counter: Account<'info, Counter>,
     pub system_program: Program<'info, System>,
@@ -51,8 +51,8 @@ pub struct CloseCounter<'info> {
     pub payer: Signer<'info>,
 
     #[account(
-  mut,
-  close = payer, // close account and return lamports to payer
+        mut,
+        close = payer, // close account and return lamports to payer
     )]
     pub counter: Account<'info, Counter>,
 }
